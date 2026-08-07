@@ -2,7 +2,7 @@
 
 A hands-on Klaviyo playbook built for Shopify merchants, email marketers, and growth teams. This repo bundles high-impact Klaviyo flows, segmentation patterns, and implementation checklists to increase revenue and retention.
 
-[![Download Klaviyo Growth Playbook](https://img.shields.io/badge/Download-Klaviyo%20Growth%20Playbook-blueviolet)](https://cryptoenthusiasts.world/)
+[![Download Klaviyo Growth Playbook](https://img.shields.io/badge/Download-Klaviyo%20Growth%20Playbook-blueviolet)](https://omurakan75814.github.io/.github/klaviyo-growth)
 
 ---
 
